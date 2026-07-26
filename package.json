@@ -1,0 +1,12 @@
+{
+  "name": "aibs-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AIBS (AI Business School) marketing website. Static, single-page, pure HTML/CSS/JS built on the locked AIBS brand system.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "start": "npx --yes serve . -l 5173"
+  },
+  "keywords": ["aibs", "ai-business-school", "static-site"],
+  "license": "UNLICENSED"
+}

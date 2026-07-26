@@ -1,0 +1,84 @@
+/* AIBS (AI Business School) design tokens
+   Locked system. Do not add colours outside this file. */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ---- Brand ---- */
+  --aibs-navy:        #0D1B3D;  /* RGB 13 27 61 | CMYK 100 91 34 53 */
+  --aibs-white:       #FFFFFF;
+  --aibs-warm:        #F6F7F9;  /* reversed lettering tone, soft light ground */
+
+  /* ---- Navy scale (white-mixed from the brand navy) ---- */
+  --aibs-navy-900:    #0D1B3D;
+  --aibs-navy-800:    #253250;
+  --aibs-navy-700:    #3D4964;
+  --aibs-navy-600:    #565F77;  /* body copy on light */
+  --aibs-navy-500:    #6E768B;  /* captions, muted labels */
+  --aibs-navy-400:    #9298A8;
+  --aibs-navy-300:    #AAAFBB;
+  --aibs-navy-200:    #CFD1D8;
+  --aibs-navy-100:    #EEEFF1;  /* alternating section ground */
+  --aibs-navy-050:    #F8F8F9;
+
+  /* ---- Utility ---- */
+  --aibs-hairline:    #DFE2E8;
+  --aibs-action:      #2457E6;  /* buttons, links, selected state ONLY */
+  --aibs-action-hover:#1B45C4;
+  --aibs-signal:      #0EA5D4;  /* data viz second series, rare technical accent */
+
+  /* ---- Functional (interfaces only) ---- */
+  --aibs-success:     #0D9668;
+  --aibs-warning:     #B45309;
+  --aibs-error:       #B91C1C;
+
+  /* ---- Type ---- */
+  --aibs-font: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+  --aibs-fs-display:  clamp(2.5rem, 5.2vw, 5rem);
+  --aibs-fs-h2:       clamp(1.75rem, 3vw, 2.75rem);
+  --aibs-fs-h3:       clamp(1.25rem, 1.6vw, 1.625rem);
+  --aibs-fs-lead:     1.25rem;
+  --aibs-fs-body:     1.0625rem;
+  --aibs-fs-label:    0.8125rem;
+
+  --aibs-lh-display:  1.08;
+  --aibs-lh-heading:  1.18;
+  --aibs-lh-body:     1.6;
+
+  --aibs-tr-display:  -0.02em;
+  --aibs-tr-label:    0.16em;
+  --aibs-tr-ladder:   0.18em;
+  --aibs-tr-subline:  0.24em;
+
+  /* ---- Space ---- */
+  --aibs-s1: 4px;   --aibs-s2: 8px;   --aibs-s3: 12px;  --aibs-s4: 16px;
+  --aibs-s5: 24px;  --aibs-s6: 32px;  --aibs-s7: 48px;  --aibs-s8: 64px;
+  --aibs-s9: 96px;  --aibs-s10:128px; --aibs-s11:160px;
+
+  --aibs-maxw:      1200px;
+  --aibs-gutter:    24px;
+  --aibs-section-y: clamp(64px, 9vw, 160px);
+
+  /* ---- Shape ---- */
+  --aibs-radius-sm: 4px;
+  --aibs-radius:    8px;
+  --aibs-radius-none: 0;
+  --aibs-shadow: 0 1px 2px rgba(13,27,61,.06), 0 8px 24px rgba(13,27,61,.06);
+}
+
+/* Reversed context: put this on any navy section and children inherit correctly. */
+.aibs-dark {
+  --aibs-fg: var(--aibs-white);
+  --aibs-fg-muted: rgba(255,255,255,.72);
+  --aibs-rule: rgba(255,255,255,.16);
+  background: var(--aibs-navy);
+  color: var(--aibs-white);
+}
+
+.aibs-light {
+  --aibs-fg: var(--aibs-navy);
+  --aibs-fg-muted: var(--aibs-navy-600);
+  --aibs-rule: var(--aibs-hairline);
+  background: var(--aibs-white);
+  color: var(--aibs-navy);
+}

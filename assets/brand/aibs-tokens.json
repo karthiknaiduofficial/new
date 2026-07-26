@@ -1,0 +1,229 @@
+{
+  "brand": "AIBS (AI Business School)",
+  "domain": "aibs.school",
+  "color": {
+    "navy": {
+      "value": "#0D1B3D",
+      "rgb": [
+        13,
+        27,
+        61
+      ],
+      "cmyk": [
+        100,
+        91,
+        34,
+        53
+      ],
+      "role": "brand primary"
+    },
+    "white": {
+      "value": "#FFFFFF",
+      "role": "paper"
+    },
+    "warm": {
+      "value": "#F6F7F9",
+      "role": "reversed lettering tone, soft ground"
+    },
+    "scale": {
+      "900": "#0D1B3D",
+      "800": "#253250",
+      "700": "#3D4964",
+      "600": "#565F77",
+      "500": "#6E768B",
+      "400": "#9298A8",
+      "300": "#AAAFBB",
+      "200": "#CFD1D8",
+      "100": "#EEEFF1",
+      "050": "#F8F8F9"
+    },
+    "hairline": "#DFE2E8",
+    "action": {
+      "value": "#2457E6",
+      "hover": "#1B45C4",
+      "role": "buttons, links, selected state only"
+    },
+    "signal": {
+      "value": "#0EA5D4",
+      "role": "data viz second series, rare technical accent"
+    },
+    "functional": {
+      "success": "#0D9668",
+      "warning": "#B45309",
+      "error": "#B91C1C"
+    },
+    "ratios": {
+      "navy_and_white": "90%",
+      "neutrals": "8%",
+      "action": "<2%",
+      "signal": "<1%"
+    }
+  },
+  "type": {
+    "family": "Montserrat",
+    "fallback": [
+      "Inter",
+      "system-ui",
+      "-apple-system",
+      "sans-serif"
+    ],
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "roles": {
+      "display": {
+        "weight": 700,
+        "size": "56-80px",
+        "tracking": "-0.02em",
+        "lineHeight": "1.05-1.12"
+      },
+      "h2": {
+        "weight": 600,
+        "size": "36-44px",
+        "tracking": "-0.01em",
+        "lineHeight": "1.15"
+      },
+      "h3": {
+        "weight": 600,
+        "size": "22-26px",
+        "tracking": "0",
+        "lineHeight": "1.3"
+      },
+      "lead": {
+        "weight": 400,
+        "size": "20px",
+        "tracking": "0",
+        "lineHeight": "1.5"
+      },
+      "body": {
+        "weight": 400,
+        "size": "16-18px",
+        "tracking": "0",
+        "lineHeight": "1.55-1.65"
+      },
+      "label": {
+        "weight": 600,
+        "size": "12-13px",
+        "tracking": "0.16em",
+        "transform": "uppercase"
+      },
+      "ladder": {
+        "weight": 600,
+        "tracking": "0.18em",
+        "transform": "uppercase"
+      },
+      "subline": {
+        "weight": 500,
+        "tracking": "0.24em"
+      },
+      "button": {
+        "weight": 600,
+        "size": "15-16px",
+        "tracking": "0.02em"
+      }
+    }
+  },
+  "space": {
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128,
+      160
+    ],
+    "maxWidth": 1200,
+    "gutter": 24,
+    "sectionY": "96-160px"
+  },
+  "shape": {
+    "radiusSm": 4,
+    "radius": 8,
+    "radiusPanel": 0,
+    "appIconRadius": "22%"
+  },
+  "logo": {
+    "lockup": {
+      "units": [
+        1118,
+        376.37
+      ],
+      "capHeight": 259,
+      "sublineCapHeight": 52,
+      "sublineGap": 53,
+      "sublineTracking": "0.24em"
+    },
+    "wordmark": {
+      "units": [
+        1118,
+        269.86
+      ]
+    },
+    "aMark": {
+      "units": [
+        316.34,
+        269.86
+      ],
+      "subpaths": 3,
+      "parts": [
+        "chevron",
+        "four-point sparkle",
+        "triangular foot"
+      ]
+    },
+    "clearspace": "height of the A on all sides",
+    "minLockupWidth": "120px digital",
+    "switchToAMarkBelow": "90px"
+  },
+  "copy": {
+    "positioning": "The New-Age Business School for Business Owners",
+    "secondary": [
+      "Build Smarter. Scale Faster. Lead the Future.",
+      "Learn. Lead. Transform.",
+      "Where AI Meets Business.",
+      "The Future Belongs to Lifelong Learners.",
+      "Empowering Business Owners"
+    ],
+    "ladder": [
+      "LEARN",
+      "APPLY",
+      "GROW",
+      "LEAD",
+      "SCALE"
+    ],
+    "values": [
+      "AI Powered",
+      "Business Focused",
+      "Practical Learning",
+      "Results Driven",
+      "Future Ready"
+    ],
+    "iconThemes": [
+      "AI and Innovation",
+      "Business Growth",
+      "Leadership",
+      "Knowledge",
+      "Community"
+    ],
+    "banned": [
+      "em dash",
+      "seamlessly",
+      "robust",
+      "leverage",
+      "revolutionize",
+      "EST.",
+      "any year",
+      "pricing",
+      "degree equivalence",
+      "guarantees"
+    ]
+  }
+}
